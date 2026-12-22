@@ -34,6 +34,8 @@ review design decisions and verify what actually ships — without claiming to h
 
 **Milovi Cake — December 2026.** PR [#251](https://github.com/FedorMilovanov/Milovi_Cake/pull/251) merged and published a focused, crawlable navigation improvement for the corporate cake landing page. Final exact-head acceptance recorded **4/4 workflows successful**, **48/48 scoped browser checks**, **992 passed / 67 conditional skips / 0 failures** in the Cake Sanity run, and **48 production smoke checks**. The change added contextual links on existing routes without new doorway pages or fabricated customer claims. [Final acceptance record](https://github.com/FedorMilovanov/Milovi_Cake/pull/251#issuecomment-7805982213).
 
+**AuditRepo — December 2026.** PR [#762](https://github.com/FedorMilovanov/AuditRepo/pull/762) merged an accumulated tooling wave into MAIN: **118 commits, 566 changed files**, merge HEAD `221c7d986dfdd98a5d69fa8e7171b373401908c9`. The commit count was checked across both pages of the GitHub PR commits API; the file count comes from the merged PR metadata.
+
 ## Product reliability investigation · Надёжность продукта
 
 **ChatGPT Plus — shared usage, Instant continuity and model routing (December 2026).** I documented a first-person reliability investigation focused on the ability to sustain useful work over time — not merely on making quota deductions more predictable.
