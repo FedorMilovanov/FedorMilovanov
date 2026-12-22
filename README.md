@@ -30,6 +30,10 @@ review design decisions and verify what actually ships — without claiming to h
 | [YouTube @TheLegendaryPoet](https://www.youtube.com/@TheLegendaryPoet) | Русская поэзия в музыкальной обработке: музыка, визуал, клипы — с ИИ на каждом этапе | видео · VK · RuTube |
 | [@milovanovaibot](https://t.me/milovanovaibot) | Telegram-тренажёр по Первому посланию Петра и Mini App | Python · MongoDB |
 
+## Недавняя проверяемая поставка · Recent verified delivery
+
+**Milovi Cake — December 2026.** PR [#251](https://github.com/FedorMilovanov/Milovi_Cake/pull/251) merged and published a focused, crawlable navigation improvement for the corporate cake landing page. Final exact-head acceptance recorded **4/4 workflows successful**, **48/48 scoped browser checks**, **992 passed / 67 conditional skips / 0 failures** in the Cake Sanity run, and **48 production smoke checks**. The change added contextual links on existing routes without new doorway pages or fabricated customer claims. [Final acceptance record](https://github.com/FedorMilovanov/Milovi_Cake/pull/251#issuecomment-7805982213).
+
 ## Цифры · Numbers
 
 `5` живых продуктов · `241` файлов CI-workflow · `221 596` запусков CI · `1 390` тестовых и QA-файлов ·
